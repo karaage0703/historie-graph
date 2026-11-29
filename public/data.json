@@ -2386,6 +2386,16 @@
       "coverageEndYear": 250,
       "kindleUrl": "https://www.amazon.co.jp/dp/B074CGD6N5",
       "relatedEventIds": ["china-three-kingdoms-start", "japan-yayoi-end"]
+    },
+    {
+      "id": "ryuusui-no-tsubasa",
+      "title": "龍帥の翼 史記・留侯世家異伝",
+      "type": "manga",
+      "remark": "川原正敏作（講談社、全25巻）。張良を主人公に、秦の中国統一から楚漢戦争の垓下の戦いまでを描く歴史漫画。表示年代は本編の主な舞台の目安。",
+      "coverageStartYear": -221,
+      "coverageEndYear": -202,
+      "kindleUrl": "https://www.amazon.co.jp/s?k=%E9%BE%8D%E5%B8%A5%E3%81%AE%E7%BF%BC+%E5%B7%9D%E5%8E%9F%E6%AD%A3%E6%95%8F+Kindle",
+      "relatedEventIds": ["550e8400-e29b-41d4-a716-446655440021", "china-chouryo-assassination", "550e8400-e29b-41d4-a716-446655440022", "550e8400-e29b-41d4-a716-446655440023", "550e8400-e29b-41d4-a716-446655440001"]
     }
   ],
   "idioms": [
