@@ -641,6 +641,19 @@
       ]
     },
     {
+      "id": "china-ningbo-incident",
+      "year": 1523,
+      "yearDisplay": "1523年",
+      "era": "明",
+      "region": "china",
+      "title": "寧波の乱",
+      "description": "日明貿易の主導権を争う大内氏と細川氏の遣明使節が、明の寧波で入港手続きの順序をめぐって武力衝突した。",
+      "links": [
+        "https://www.hi.u-tokyo.ac.jp/publication/syoho/29/pub_shiryo-09-20/",
+        "https://museum.city.fukuoka.jp/archives/leaflet/325/index.html"
+      ]
+    },
+    {
       "id": "china-ming-end",
       "year": 1644,
       "yearDisplay": "1644年",
@@ -2396,6 +2409,16 @@
       "coverageEndYear": -202,
       "kindleUrl": "https://www.amazon.co.jp/s?k=%E9%BE%8D%E5%B8%A5%E3%81%AE%E7%BF%BC+%E5%B7%9D%E5%8E%9F%E6%AD%A3%E6%95%8F+Kindle",
       "relatedEventIds": ["550e8400-e29b-41d4-a716-446655440021", "china-chouryo-assassination", "550e8400-e29b-41d4-a716-446655440022", "550e8400-e29b-41d4-a716-446655440023", "550e8400-e29b-41d4-a716-446655440001"]
+    },
+    {
+      "id": "kaizoku-shoujo",
+      "title": "海賊×少女",
+      "type": "manga",
+      "remark": "梶川卓郎作（芳文社『週刊漫画TIMES』）。室町幕府が失った日本国王印（金印）を求め、少女・燕が明へ向かう歴史漫画。冒頭で寧波の乱を描く。本編の表示年代は徐海や胡宗憲の活動時期をもとにした目安。",
+      "coverageStartYear": 1553,
+      "coverageEndYear": 1556,
+      "kindleUrl": "https://www.amazon.co.jp/dp/B0FW3XZRMY",
+      "relatedEventIds": ["china-ningbo-incident"]
     }
   ],
   "idioms": [
