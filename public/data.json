@@ -2419,6 +2419,16 @@
       "coverageEndYear": 1556,
       "kindleUrl": "https://www.amazon.co.jp/dp/B0FW3XZRMY",
       "relatedEventIds": ["china-ningbo-incident"]
+    },
+    {
+      "id": "nobunaga-no-chef",
+      "title": "信長のシェフ",
+      "type": "manga",
+      "remark": "梶川卓郎作（芳文社、全37巻）。西村ミツルは1〜10巻の原作、11〜12巻の料理監修を担当。現代の料理人ケンが戦国時代にタイムスリップし、織田信長に仕える歴史フィクション。表示年代はケンが京都に現れる1568年から、物語の山場となる本能寺の変（1582年）まで。",
+      "coverageStartYear": 1568,
+      "coverageEndYear": 1582,
+      "kindleUrl": "https://www.amazon.co.jp/dp/B00CA08I4S",
+      "relatedEventIds": ["japan-muromachi-end"]
     }
   ],
   "idioms": [
