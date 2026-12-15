@@ -1,4 +1,8 @@
-# Historie Graph
+# [Historie Graph の新サイトを開く ↗](https://historie-graph.karaage0703.workers.dev/)
+
+Historie Graph は移転しました。最新の年表や人物相関図、作品・動画・音声コンテンツは新サイトでご覧ください。
+
+## 旧サイトについて
 
 歴史イベントをタイムラインで管理・表示するWebアプリケーション。関連する漫画・小説などのメディア情報も一緒に管理できます。
 
